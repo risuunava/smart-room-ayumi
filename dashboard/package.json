@@ -1,0 +1,9 @@
+{
+  "dependencies": {
+    "firebase": "^12.15.0",
+    "recharts": "^3.8.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.0.0"
+  }
+}

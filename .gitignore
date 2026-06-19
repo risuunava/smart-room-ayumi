@@ -1,0 +1,31 @@
+# Credentials
+firmware/smart_room_ayumi/config.h
+ml-service/app/firebase/service_account.json
+ml-service/.env
+dashboard/.env.local
+ayumi-extension/config.py
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Node
+node_modules/
+.next/
+.vercel/
+
+# Model files
+ml-service/app/ml/models/*.joblib
+
+# Dataset raw
+ml-service/dataset/raw/
+
+# Misc
+.DS_Store
+*.log
+Thumbs.db
+```
